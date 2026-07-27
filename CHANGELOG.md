@@ -2,6 +2,16 @@
 
 Tous les changements notables apportés à Piano Jazz Concept seront documentés dans ce fichier.
 
+## 2026-07-27
+
+### Nouveaux morceaux
+- **4 nouveaux morceaux ajoutés au catalogue** — Le catalogue passe à 325 morceaux
+- Nouvelle vidéo intégrée : **Dune (Toto) Vs. Dune (Hans Zimmer)** — Étienne compare les deux musiques emblématiques de Dune, celle du film de 1984 et celle de 2021, puis élargit la réflexion sur la musique de film d'aujourd'hui :
+  - Dune (Main Title) — Toto
+  - Antar, Symphonie n°2 (Nikolaï Rimski-Korsakov)
+  - Dune, thème principal version 2021 (Hans Zimmer)
+  - The Mandalorian (Ludwig Göransson)
+
 ## 2026-07-07
 
 ### Nouveaux morceaux
