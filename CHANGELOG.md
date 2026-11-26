@@ -2,6 +2,38 @@
 
 Tous les changements notables apportés à Piano Jazz Concept seront documentés dans ce fichier.
 
+## 2026-11-26
+
+### Nouveaux morceaux
+- **13 nouveaux morceaux ajoutés au catalogue** — Le catalogue passe à 338 morceaux
+- Nouvelle vidéo intégrée : **Les degrés mobiles : une astuce à mille milliards de dollars (Philippe Sarde)** — Étienne analyse les deux grands thèmes écrits par Philippe Sarde pour le film d'Henri Verneuil, une musique pour quatre pianos, et s'en sert pour expliquer les degrés mobiles et les modes parallèles :
+  - Mille milliards de dollars (Philippe Sarde)
+  - Les Parapluies de Cherbourg (Michel Legrand)
+- Nouvelle vidéo intégrée : **Columbo : l'incroyable harmonie d'une scène d'ouverture** — Trente secondes de musique d'accompagnement passées au crible : tritons, accords superposés « à la Messiaen » et échelle augmentée, dans une série pourtant très grand public :
+  - Columbo – Exercice fatal, scène d'ouverture (Dick De Benedictis)
+- Nouvelle vidéo intégrée : **C'est si bon : cours d'harmonisation jazz au piano** — Cours complet autour de la célèbre chanson de 1947 : mélodie et basse, notes guides, harmonisation à 4 et 5 voix, accords de passage :
+  - C'est si bon (Henri Betti)
+- Nouvelle vidéo intégrée : **Appoggiature : le contexte idéal** — Court extrait du cours précédent, consacré à l'art de placer une appoggiature :
+  - C'est si bon (Henri Betti)
+- Nouvelle vidéo intégrée : **La Chronique culturelle #5** — Huit coups de cœur d'Étienne, presque tous tirés de l'actualité du jazz :
+  - Take the Airplane — Big Band Brass
+  - Ce qui reste à venir — Ziv Ravitz & Christophe Panzani
+  - Batarsité — Abraham Réunion feat. Danyèl Waro
+  - Alla Turca Variations — Lucas Debargue
+  - L'enfance s'efface — Ellinoa
+  - Les Parapluies de Cherbourg — Cécile McLorin Salvant
+  - Hymne pour Marcel — Mark Priore
+  - Borah ! Borah ! — Big Band Brass
+
+### Autres ajouts
+- Sept autres vidéos récentes sont désormais intégrées (réflexions et actualités, sans analyse d'un morceau en particulier) :
+  - **Revue de presse 2026 Fling & l'Élève est le maître** — Extraits d'émissions de radio consacrées à l'album Fling et au livre d'Étienne
+  - **Devenir pro au temps de l'IA** — Réflexion sur le choix d'une carrière de musicien aujourd'hui
+  - **La passion ou rien !** et **Nous manquons d'amateurs !** — Deux courtes vidéos sur la vocation et la pratique en amateur
+  - **L'Appauvrissement musical confirmé par une étude** — Étienne commente une étude scientifique sur la simplification des mélodies et des accords
+  - **Une Caution scientifique** — Court extrait de la vidéo précédente
+  - **L'affaire Thélyson Orélien et la rupture du pacte de confiance** — Réflexion sur l'IA et la création
+
 ## 2026-07-27
 
 ### Nouveaux morceaux
