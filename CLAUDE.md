@@ -243,7 +243,7 @@ Templates:
 - **Source directory:** `/home/PianoJazzConcept/Piano-Jazz-Concept`
 - **WSGI file:** `/var/www/pianojazzconcept_pythonanywhere_com_wsgi.py`
 - **Static files:** URL `/static` → `/home/PianoJazzConcept/Piano-Jazz-Concept/static`
-- **Free tier limit:** The **"Run until 1 month from today"** button (in the "Best before date:" section of the webapps page) must be clicked once per month or the site gets disabled (email reminder sent). This is the ONLY step the API token cannot do — it's a web-UI-only form. Last clicked: 2026-07-07 (valid until ~2026-08-07). When Chrome happens to be open on the webapps page, click it; otherwise Colin handles it monthly from the email reminder. No CPU limit on web app itself.
+- **Free tier limit:** The **"Run until 1 month from today"** button (in the "Best before date:" section of the webapps page) must be clicked once per month or the site gets disabled (email reminder sent). This is the ONLY step the API token cannot do — it's a web-UI-only form. The click itself is NOT automated (Colin's decision, 2026-11-26): he handles it monthly from the email reminder; when Chrome happens to be open on the webapps page, click it. The current expiry date IS readable from the terminal — see the "Site expiry date" call under "Other useful API calls" — so check it at each deploy and mention it if fewer than ~10 days remain. Last checked: 2026-11-26 → expiry 2026-12-26. No CPU limit on web app itself.
 
 ### How to Deploy to Production (API TOKEN — NO CHROME NEEDED)
 
@@ -290,6 +290,9 @@ curl -s -H "Authorization: Token $TOKEN" \
   -o database/prod_backup_$(date +%Y%m%d).db
 # CPU quota:
 curl -s -H "Authorization: Token $TOKEN" "$BASE/cpu/"
+# Site expiry date (the "Best before date" that the monthly button extends) + enabled flag:
+curl -s -H "Authorization: Token $TOKEN" "$BASE/webapps/PianoJazzConcept.pythonanywhere.com/" \
+  | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['expiry'], 'enabled:', d['enabled'])"
 ```
 
 ### Deploy Workflow Summary
